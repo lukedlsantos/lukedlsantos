@@ -1,6 +1,6 @@
 ### Luke at [snoozey](https://snoozeyai.com)
 
-I build systems that bring in business while you sleep. SEO, local SEO, ads, AI automations and websites for small businesses.
+I plan the growth strategy for small businesses, then build the systems that bring in business while you sleep: SEO, local SEO, ads, AI automations and websites.
 
 The tools I use to do it are here, free. Each one is a Claude Code skill that does one job. Copy one folder into `~/.claude/skills/` and it works.
 
